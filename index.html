@@ -75,6 +75,8 @@ main { counter-reset: pg; }
 .snd { position: fixed; z-index: 21; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: var(--gap); padding: 10px var(--gut) calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--black); border-top: 2px solid var(--hot); }
 .btn { font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; background: var(--hot); color: var(--black); border: 0; padding: 10px 16px; cursor: pointer; }
 .btn:focus-visible, a:focus-visible { outline: 3px solid var(--bone); outline-offset: 3px; }
+a.btn { display: inline-block; text-decoration: none; }
+.btn.ghost { background: var(--black); color: var(--bone); border: 2px solid var(--bone); padding: 8px 14px; }
 .hot .btn { background: var(--black); color: var(--bone); }
 #viz { flex: 1; min-width: 0; height: 28px; display: block; }
 #now { color: var(--soft); white-space: nowrap; }
@@ -174,7 +176,7 @@ main { counter-reset: pg; }
   <p class="facts mono">Produtor.<br>Artista.<br>9,6 bilhões de streams<br>nos créditos.</p>
   <div class="in">
     <h1 class="d">Salve Malak</h1>
-    <div class="enter"><button class="btn" id="enter" type="button">▶ Entrar com som</button><span class="mono sub">Role a página. O som muda de vibe a cada tela.</span></div>
+    <div class="enter"><button class="btn" id="enter" type="button">▶ Entrar com som</button><a class="btn ghost" href="https://salvemalak.com.br/ouca/" target="_blank" rel="noopener">Ouça o Malak →</a><span class="mono sub">Role a página. O som muda de vibe a cada tela.</span></div>
   </div>
 </section>
 
@@ -389,6 +391,9 @@ main { counter-reset: pg; }
     <div class="contact end">
       <div><p class="mono">Contato comercial</p><div class="row"><p class="v" id="mail">contato@salvemalak.com.br</p><button class="btn" id="copy" type="button">Copiar e-mail</button></div></div>
       <div><p class="mono">No assunto</p><p class="v">Media kit dez 2026</p></div>
+    </div>
+    <div class="contact" style="padding-top:24px;">
+      <div><a class="btn" href="https://salvemalak.com.br/ouca/" target="_blank" rel="noopener">Ouça o Malak →</a></div><div></div>
     </div>
   </div>
 </section>

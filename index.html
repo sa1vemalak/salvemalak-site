@@ -89,7 +89,9 @@ a.btn { display: inline-block; text-decoration: none; }
 #capa h1 { font-size: clamp(64px, 18.4vw, 350px); color: var(--hot); white-space: nowrap; transform-origin: left bottom; transform: scale(calc(1 + var(--lvl) * 0.03)); }
 #capa .facts { position: absolute; left: var(--gut); top: var(--top); line-height: 1.6; }
 @media (min-width: 900px) { #capa .facts { font-size: 16px; } }
-.enter { display: flex; flex-wrap: wrap; gap: 12px var(--gap); align-items: center; margin-top: 16px; }
+.d, .giant, .name, .lineup { pointer-events: none; }
+.lineup, .contact { pointer-events: auto; }
+.enter { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 12px var(--gap); align-items: center; margin-top: 16px; }
 
 /* Manifesto */
 #manifesto .d { font-size: clamp(40px, 8.4vw, 150px); line-height: 0.98; }

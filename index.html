@@ -102,6 +102,11 @@ a.btn { display: inline-block; text-decoration: none; }
 .trk .pos { color: #8A8A8A; width: 28px; flex: none; }
 .trk .ti { flex: 1; min-width: 0; font-weight: 600; font-size: clamp(18px, 2vw, 34px); line-height: 1.15; }
 .trk .ti i { font-style: normal; font-weight: 400; color: #8A8A8A; }
+.wks .tag { margin: 24px 0 10px; }
+.wk { display: flex; gap: var(--gap); align-items: baseline; justify-content: space-between; border-top: 2px solid var(--black); padding: 9px 0; font-size: clamp(16px, 1.45vw, 23px); line-height: 1.2; }
+.wk:last-child { border-bottom: 2px solid var(--black); }
+.wk b { font-weight: 700; white-space: nowrap; }
+.wk i { font-style: normal; color: var(--ink); text-align: right; }
 .trk .st { font-family: var(--display); color: var(--hot); font-size: clamp(30px, 3.6vw, 60px); line-height: 1; white-space: nowrap; }
 .coal .rule { border-top-color: var(--line); }
 
@@ -187,6 +192,7 @@ a.btn { display: inline-block; text-decoration: none; }
   .enter { margin-top: 20px; }
   #manifesto .d { font-size: calc(var(--w) / 5.85); line-height: .98; }
   .trk .ti i { display: block; font-size: 14px; margin-top: 2px; }
+  .wk { display: block; } .wk i { display: block; text-align: left; font-size: 14px; margin-top: 2px; }
   .tl .y { font-size: 64px; }
   .years .y { font-size: 28px; width: 72px; }
   .years .sub { font-size: 16px; }
@@ -272,10 +278,17 @@ a.btn { display: inline-block; text-decoration: none; }
     <p class="mono tag">Com quem já assinou</p>
     <div class="two">
       <p class="d giant" style="--gw:1.88;">600+</p>
-      <div><p class="lead">artistas e músicos dividindo crédito nas mesmas faixas.</p>
-      <p class="sub" style="margin-top:14px;">Produtor, compositor, violonista e diretor musical. Cofundador do Poesia Acústica, sócio da Pineapple Storm e do Brainstorm Estúdio.</p></div>
+      <div class="wks">
+        <p class="lead">artistas e músicos dividindo crédito nas mesmas faixas.</p>
+        <p class="mono tag">Além do Poesia Acústica</p>
+        <div class="wk"><b>Gato Siamês</b><i>Ludmilla e Xamã</i></div>
+        <div class="wk"><b>Deuses Ateus</b><i>Filipe Ret, Djonga e Delacruz</i></div>
+        <div class="wk"><b>Nosso Flow</b><i>Sorriso Maroto e L7NNON</i></div>
+        <div class="wk"><b>Cartas de Amor</b><i>EP solo, com Dudu</i></div>
+        <div class="wk"><b>Importante</b><i>EP solo, com Chris MC</i></div>
+      </div>
     </div>
-    <p class="mono tag" style="margin-top:48px;">Os 251 créditos, por função</p>
+    <p class="mono tag" style="margin-top:36px;">Os 251 créditos, por função</p>
     <div class="tl">
       <div><p class="y">232</p><p class="mono sub">compositor</p></div>
       <div><p class="y">200</p><p class="mono sub">letrista</p></div>

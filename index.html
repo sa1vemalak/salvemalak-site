@@ -167,6 +167,38 @@ a.btn { display: inline-block; text-decoration: none; }
 .lk { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 900px) { .contact.c3 > :nth-child(1) { grid-column: span 5; } .contact.c3 > :nth-child(2) { grid-column: span 4; } .contact.c3 > :nth-child(3) { grid-column: span 3; } }
 
+.mbr { display: none; }
+/* Celular: cada página vira um pôster em pé, com o número ocupando a largura toda */
+@media (max-width: 640px) {
+  :root { --w: calc(100vw - 2 * var(--gut)); --top: 72px; --bot: 96px; }
+  .mbr { display: inline; }
+  .giant { font-size: calc(var(--w) / var(--gw, 2.4)); line-height: .9; }
+  .h { font-size: calc(var(--w) / 7.7); margin-bottom: 24px; }
+  .two { row-gap: 32px; }
+  #capa img { top: 128px; bottom: auto; height: 58svh; }
+  #capa h1 { white-space: normal; font-size: calc(var(--w) / 2.64); line-height: .84; }
+  #capa .facts { top: 56px; }
+  .enter { margin-top: 20px; }
+  #manifesto .d { font-size: calc(var(--w) / 5.85); line-height: .98; }
+  .trk .ti i { display: block; font-size: 14px; margin-top: 2px; }
+  .tl .y { font-size: 64px; }
+  .years .y { font-size: 28px; width: 72px; }
+  .years .sub { font-size: 16px; }
+  #imprensa .d { font-size: calc(var(--w) / 4); }
+  #imprensa .lead { margin-bottom: 32px; }
+  #imprensa .lineup { font-size: calc(var(--w) / 8.4); }
+  #imprensa .lineup span { display: block; }
+  #imprensa .lineup i { display: none; }
+  .fhead .d { font-size: calc(var(--w) / 6.75); }
+  .fgrid { margin-top: 24px; }
+  .fc { padding: 12px 0 16px; gap: 4px; border-top-width: 3px; }
+  .fc .n { font-size: 30px; }
+  .fc .fd { font-size: 15px; }
+  .meter { margin-bottom: 10px; }
+  #contato .d { font-size: calc(var(--w) / 2.48); margin-top: auto; }
+  #contato .contact { margin-top: 0; padding-top: 28px; row-gap: 18px; }
+  .contact .v { font-size: 22px; }
+}
 @media (min-width: 900px) { html { scroll-snap-type: y proximity; } .pg { scroll-snap-align: start; } }
 /* Entrada das páginas */
 .rv { transition: transform .7s cubic-bezier(.2,.7,.2,1), opacity .7s; }
@@ -183,7 +215,7 @@ a.btn { display: inline-block; text-decoration: none; }
   <img src="img/capa.jpg" alt="Salve Malak de óculos escuros e jaqueta preta, em preto e branco">
   <p class="facts mono">Produtor.<br>Artista.<br>9,6 bilhões de streams<br>nos créditos.</p>
   <div class="in">
-    <h1 class="d">Salve Malak</h1>
+    <h1 class="d">Salve<br class="mbr"> Malak</h1>
     <div class="enter"><button class="btn" id="enter" type="button">▶ Entrar com som</button><a class="btn ghost" href="https://salvemalak.com.br/ouca/" target="_blank" rel="noopener">Ouça o Malak →</a><span class="mono sub hint">Role a página. O som muda de vibe a cada tela.</span></div>
   </div>
 </section>
@@ -200,7 +232,7 @@ a.btn { display: inline-block; text-decoration: none; }
   <div class="in rv">
     <p class="mono tag">Toda a carreira, somando as plataformas</p>
     <div class="two">
-      <div><p class="d giant">9,6 bi</p><p class="lead" style="margin-top:28px;">de streams nas faixas que levam o nome dele nos créditos.</p><p class="sub">9.579.583.061 no Muso.ai</p></div>
+      <div><p class="d giant" style="--gw:2.2;">9,6 bi</p><p class="lead" style="margin-top:28px;">de streams nas faixas que levam o nome dele nos créditos.</p><p class="sub">9.579.583.061 no Muso.ai</p></div>
       <div>
         <div class="rule"><p class="name">5,8 bi</p><p class="sub">views em TikTok, Shorts e Reels</p></div>
         <div class="rule"><p class="name">5,3 mi</p><p class="sub">Shazams: gente parando pra saber que música é essa</p></div>
@@ -237,7 +269,7 @@ a.btn { display: inline-block; text-decoration: none; }
   <div class="in rv">
     <p class="mono tag">Com quem ele já assinou</p>
     <div class="two">
-      <p class="d giant">600+</p>
+      <p class="d giant" style="--gw:1.88;">600+</p>
       <div><p class="lead">artistas e músicos já dividiram crédito com ele.</p>
       <p class="sub" style="margin-top:14px;">Produtor, compositor, violonista e diretor musical. Cofundador do Poesia Acústica, sócio da Pineapple Storm e do Brainstorm Estúdio.</p></div>
     </div>
@@ -271,7 +303,7 @@ a.btn { display: inline-block; text-decoration: none; }
     <p class="mono tag">No palco</p>
     <div class="two">
       <div>
-        <p class="d giant">3×</p>
+        <p class="d giant" style="--gw:1.6;">3×</p>
         <p class="name" style="margin:8px 0 20px; --ob:.031em;">Rock in Rio</p>
         <div class="years">
           <div><span class="y">2022</span><span class="sub">Com Teto, no Palco Supernova</span></div>
@@ -292,7 +324,7 @@ a.btn { display: inline-block; text-decoration: none; }
   <div class="in rv">
     <p class="mono tag">Instagram @salvemalak · últimos 90 dias</p>
     <div class="two">
-      <div><p class="d giant" style="--ob:0em;">4,1 mi</p><p class="lead" style="margin-top:28px;">de visualizações em três meses</p><p class="sub">4.086.744 no painel do Instagram</p></div>
+      <div><p class="d giant" style="--ob:0em;--gw:2.31;">4,1 mi</p><p class="lead" style="margin-top:28px;">de visualizações em três meses</p><p class="sub">4.086.744 no painel do Instagram</p></div>
       <div>
         <div class="rule"><p class="name" style="--ob:0em;">156.355</p><p class="sub">seguidores, perfil verificado</p></div>
         <div class="rule"><p class="name">393 mil</p><p class="sub">interações com o conteúdo</p></div>
@@ -306,7 +338,7 @@ a.btn { display: inline-block; text-decoration: none; }
 <section class="pg bone" id="alcance" data-vibe="No alto" data-scene="1|20000|0.08|1">
   <div class="in rv">
     <p class="mono tag">Por que isso importa pra marca</p>
-    <p class="d giant">9 em 10</p>
+    <p class="d giant" style="--gw:3.0;">9 em 10</p>
     <p class="lead" style="margin-top:20px;">visualizações vêm de quem ainda não segue ele. A marca fala com gente nova.</p>
     <div class="split-bar"><div class="a"></div><div class="b"></div></div>
     <div class="cap mono"><span>89,7% não seguidores</span><span>10,3% seguidores</span></div>
@@ -324,7 +356,7 @@ a.btn { display: inline-block; text-decoration: none; }
     <p class="mono tag">Quem segue · 156 mil seguidores</p>
     <div class="two">
       <div>
-        <p class="d giant" style="--ob:.031em;">79%</p>
+        <p class="d giant" style="--ob:.031em;--gw:2.08;">79%</p>
         <p class="lead" style="margin-top:16px;">têm de 18 a 34 anos</p>
         <p class="name" style="margin-top:40px;">51 / 49</p><p class="sub">homens e mulheres, quase meio a meio</p>
       </div>

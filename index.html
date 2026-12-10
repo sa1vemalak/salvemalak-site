@@ -123,6 +123,8 @@ a.btn { display: inline-block; text-decoration: none; }
 .years .y { color: var(--hot); font-size: 36px; width: 96px; flex: none; line-height: 1; }
 .lineup { font-size: clamp(36px, 4.6vw, 84px); line-height: 1.06; }
 .lineup i { font-style: normal; color: var(--hot); }
+.lineup span { white-space: nowrap; }
+@media (max-width: 899px) { .hint { display: none; } }
 .fest { display: block; width: 100%; height: auto; font-family: var(--display); letter-spacing: 1px; }
 
 /* Barras */
@@ -180,7 +182,7 @@ a.btn { display: inline-block; text-decoration: none; }
   <p class="facts mono">Produtor.<br>Artista.<br>9,6 bilhões de streams<br>nos créditos.</p>
   <div class="in">
     <h1 class="d">Salve Malak</h1>
-    <div class="enter"><button class="btn" id="enter" type="button">▶ Entrar com som</button><a class="btn ghost" href="https://salvemalak.com.br/ouca/" target="_blank" rel="noopener">Ouça o Malak →</a><span class="mono sub">Role a página. O som muda de vibe a cada tela.</span></div>
+    <div class="enter"><button class="btn" id="enter" type="button">▶ Entrar com som</button><a class="btn ghost" href="https://salvemalak.com.br/ouca/" target="_blank" rel="noopener">Ouça o Malak →</a><span class="mono sub hint">Role a página. O som muda de vibe a cada tela.</span></div>
   </div>
 </section>
 
@@ -347,7 +349,7 @@ a.btn { display: inline-block; text-decoration: none; }
     <p class="mono tag">Na imprensa</p>
     <p class="d">Billboard Brasil</p>
     <p class="lead sub">Várias matérias sobre a carreira dele. É a casa onde ele mais aparece.</p>
-    <p class="lineup">Som Brasil na Globo <i>·</i> Sua Música <i>·</i> Flamengo TV</p>
+    <p class="lineup"><span>Som Brasil na Globo</span> <i>·</i> <span>Sua Música</span> <i>·</i> <span>Flamengo TV</span></p>
     <p class="note">Som Brasil: especial do Poesia Acústica com Pedro Bial, 2024 · Veículos lidos no perfil @salvemalak em 28/11/2026</p>
   </div>
 </section>

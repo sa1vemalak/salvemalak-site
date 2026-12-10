@@ -103,9 +103,13 @@ a.btn { display: inline-block; text-decoration: none; }
 .trk .ti { flex: 1; min-width: 0; font-weight: 600; font-size: clamp(18px, 2vw, 34px); line-height: 1.15; }
 .trk .ti i { font-style: normal; font-weight: 400; color: #8A8A8A; }
 .wks .tag { margin: 0 0 10px; }
-.salves { font-size: clamp(38px, 6.9vw, 126px); line-height: 1.06; --ob: .016em; }
-.salves span { margin-right: .18em; }
-.works { margin-top: clamp(20px, 2.4vw, 40px); font-size: clamp(15px, 1.35vw, 22px); max-width: 60em; }
+.lolla { container-type: inline-size; }
+.lolla .lineup { font-size: calc(100cqw / var(--r)); line-height: 1.04; white-space: nowrap; --ob: 0em; }
+.lolla .lineup:first-child { color: var(--hot); }
+.lolla .lineup:first-child i { color: var(--bone); }
+@media (max-width: 640px) { .lolla .lineup { white-space: normal; font-size: 19px; line-height: 1.12; margin-bottom: 5px; } .lolla .lineup:nth-child(1) { font-size: 46px; } .lolla .lineup:nth-child(2) { font-size: 38px; } .lolla .lineup:nth-child(3) { font-size: 31px; } .lolla .lineup:nth-child(4) { font-size: 26px; } }
+.works { margin-top: clamp(20px, 2.4vw, 40px); font-size: clamp(14px, 1.25vw, 21px); }
+#oficio .rule .sub { margin-top: 8px; }
 @media (min-width: 900px) { .two.half > :first-child, .two.half > :last-child { grid-column: span 6; } }
 @media (max-width: 899px) { .two.half { row-gap: 0; } }
 .wk { display: flex; gap: var(--gap); align-items: baseline; justify-content: space-between; border-top: 2px solid var(--black); padding: 9px 0; font-size: clamp(16px, 1.45vw, 23px); line-height: 1.2; }
@@ -280,9 +284,19 @@ a.btn { display: inline-block; text-decoration: none; }
 
 <section class="pg" id="quem" data-vibe="Créditos" data-scene="0|20000|0.05|1">
   <div class="in rv">
-    <p class="mono tag">Além do Poesia Acústica</p>
-    <p class="lineup salves"><span><i>Salve</i> Ludmilla</span> <span><i>Salve</i> Ana Castela</span> <span><i>Salve</i> Xamã</span> <span><i>Salve</i> Filipe Ret</span> <span><i>Salve</i> L7NNON</span> <span><i>Salve</i> Sorriso Maroto</span> <span><i>Salve</i> Oruam</span> <span><i>Salve</i> Djonga</span> <span><i>Salve</i> Delacruz</span> <span><i>Salve</i> Chris MC</span> <span><i>Salve</i> Dudu</span></p>
-    <p class="sub works">Gato Siamês · Despedida · Você Não Ama Ninguém · Eu Não Sou Tão Bom Assim · Fútil · Planos · Poetas no Topo 5 · Cartas de Amor</p>
+    <p class="mono tag">Com quem já assinou</p>
+    <div class="lolla">
+      <p class="lineup" style="--r:14.429;"><span>MC Ryan SP</span> <i>·</i> <span>Ludmilla</span> <i>·</i> <span>Ana Castela</span></p>
+      <p class="lineup" style="--r:15.172;"><span>Luísa Sonza</span> <i>·</i> <span>Filipe Ret</span> <i>·</i> <span>Xamã</span> <i>·</i> <span>Matuê</span></p>
+      <p class="lineup" style="--r:17.468;"><span>L7NNON</span> <i>·</i> <span>Orochi</span> <i>·</i> <span>Oruam</span> <i>·</i> <span>MC Cabelinho</span> <i>·</i> <span>BK</span></p>
+      <p class="lineup" style="--r:22.935;"><span>Sorriso Maroto</span> <i>·</i> <span>Marina Sena</span> <i>·</i> <span>Gloria Groove</span> <i>·</i> <span>KayBlack</span></p>
+      <p class="lineup" style="--r:30.250;"><span>MC Hariel</span> <i>·</i> <span>MC Poze do Rodo</span> <i>·</i> <span>Delacruz</span> <i>·</i> <span>Djonga</span> <i>·</i> <span>Teto</span> <i>·</i> <span>WIU</span> <i>·</i> <span>MC PH</span> <i>·</i> <span>Chefin</span></p>
+      <p class="lineup" style="--r:28.366;"><span>Tz da Coronel</span> <i>·</i> <span>Luiz Lins</span> <i>·</i> <span>BIN</span> <i>·</i> <span>Caio Luccas</span> <i>·</i> <span>Knust</span> <i>·</i> <span>Azzy</span> <i>·</i> <span>Chris MC</span> <i>·</i> <span>Pk</span></p>
+      <p class="lineup" style="--r:34.789;"><span>Lourena</span> <i>·</i> <span>Borges</span> <i>·</i> <span>Luccas Carlos</span> <i>·</i> <span>Vitão</span> <i>·</i> <span>Kayuá</span> <i>·</i> <span>Kevin o Chris</span> <i>·</i> <span>Dudu</span> <i>·</i> <span>Ducon</span> <i>·</i> <span>Negra Li</span></p>
+      <p class="lineup" style="--r:38.132;"><span>Maquiny</span> <i>·</i> <span>Bob do Contra</span> <i>·</i> <span>NandaTsunami</span> <i>·</i> <span>Sant</span> <i>·</i> <span>Major RD</span> <i>·</i> <span>Cesar MC</span> <i>·</i> <span>MV Bill</span> <i>·</i> <span>Pelé MilFlows</span></p>
+      <p class="lineup" style="--r:40.727;"><span>Black</span> <i>·</i> <span>Cynthia Luz</span> <i>·</i> <span>Alee</span> <i>·</i> <span>Budah</span> <i>·</i> <span>JayA Luuck</span> <i>·</i> <span>Froid</span> <i>·</i> <span>Slipmami</span> <i>·</i> <span>Dk 47</span> <i>·</i> <span>Don L</span> <i>·</i> <span>Lukinhas</span> <i>·</i> <span>Elana Dara</span></p>
+    </div>
+    <p class="sub works">Fora do Poesia: Gato Siamês · Despedida · Você Não Ama Ninguém · Eu Não Sou Tão Bom Assim · Fútil · Planos · Poetas no Topo 5 · Cartas de Amor</p>
     <p class="note">Entre mais de 600 artistas e músicos nos créditos · Fontes: Muso.ai e Spotify, 10/12/2026</p>
   </div>
 </section>
@@ -292,9 +306,9 @@ a.btn { display: inline-block; text-decoration: none; }
     <div class="txt rv">
       <p class="mono tag">O ofício</p>
       <h2 class="d h" style="--ob:.031em;">Produtor e artista</h2>
-      <div class="rule"><h3 class="name fs-m" style="--ob:.031em;">Produção musical</h3><p class="sub">Assina a produção das edições do Poesia Acústica.</p></div>
-      <div class="rule"><h3 class="name fs-m" style="--ob:.031em;">Direção musical</h3><p class="sub">Monta banda, arranjo e show, do violão ao naipe de sopros.</p></div>
-      <div class="rule"><h3 class="name fs-m" style="--ob:0em;">Artista</h3><p class="sub">Compositor e violonista. Lançou dois EPs em 2026 e tem canal próprio no YouTube, o @dailydoMalak.</p></div>
+      <div class="rule"><h3 class="name fs-m" style="--ob:.031em;">Produção musical</h3><p class="sub">Transforma ideias em faixas prontas para o público. Malak desenvolve a sonoridade de cada música, trabalha nos arranjos e coordena as etapas da produção, desde a concepção e gravação à finalização. Assina a produção musical das edições do Poesia Acústica.</p></div>
+      <div class="rule"><h3 class="name fs-m" style="--ob:.031em;">Direção musical</h3><p class="sub">Leva a música do estúdio ao palco. Malak concebe os arranjos, monta e orienta a banda e conduz os ensaios e a execução ao vivo. Do violão ao naipe de sopros, cada elemento é pensado para dar força e unidade ao show.</p></div>
+      <div class="rule"><h3 class="name fs-m" style="--ob:0em;">Artista</h3><p class="sub">Compositor e violonista, Malak também cria e interpreta o próprio repertório. Em 2026, lançou dois EPs e compartilha seu processo de produção no YouTube, no canal @dailydoMalak.</p></div>
       <p class="credit">Foto: divulgação</p>
     </div>
     <div class="ph"><img src="img/violao.jpg" alt="Salve Malak sorrindo, sentado com o violão, em preto e branco"></div>

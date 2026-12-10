@@ -563,6 +563,27 @@ a.btn { display: inline-block; text-decoration: none; }
     function sel() { var r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Selecionado'; }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { btn.textContent = 'Copiado'; }, sel); else sel();
   });
+  // Setas, PageUp/PageDown e espaço andam uma página por vez
+  var kt = -1, ktT = 0;
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var k = e.key, t = e.target, tag = t && t.tagName;
+    var dir = (k === 'ArrowDown' || k === 'PageDown' || (k === ' ' && !e.shiftKey)) ? 1 : (k === 'ArrowUp' || k === 'PageUp' || (k === ' ' && e.shiftKey)) ? -1 : 0;
+    if (!dir) return;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (k === ' ' && (tag === 'BUTTON' || tag === 'A'))) return;
+    var i = 0, vh = window.innerHeight;
+    pages.forEach(function (p, n) { if (p.getBoundingClientRect().top <= 2) i = n; });
+    if (kt < 0) {
+      var r = pages[i].getBoundingClientRect();
+      if (dir > 0 && r.bottom > vh + 2) return;
+      if (dir < 0 && r.top < -2) { if (r.height > vh + 2) return; kt = i + 1; }
+      else kt = i;
+    }
+    kt = Math.max(0, Math.min(pages.length - 1, kt + dir));
+    e.preventDefault();
+    pages[kt].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    clearTimeout(ktT); ktT = setTimeout(function () { kt = -1; }, 700);
+  });
 })();
 </script>
 

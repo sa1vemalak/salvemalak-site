@@ -118,8 +118,13 @@ main { counter-reset: pg; }
 
 /* Palcos */
 .years > div { display: flex; gap: var(--gap); align-items: baseline; border-top: 2px solid var(--line); padding: 12px 0; }
-.years .y { color: var(--hot); font-size: 36px; width: 96px; flex: none; }
+.years .y { color: var(--hot); font-size: 36px; width: 96px; flex: none; line-height: 1; }
 .lineup { font-size: clamp(36px, 4.6vw, 84px); line-height: 1.06; }
+.bill { font-family: var(--display); text-transform: uppercase; line-height: 1.08; font-size: calc((100vw - 2 * var(--gut)) / 11.2); }
+.bill p { display: flex; flex-direction: column; }
+.bill span { white-space: nowrap; }
+.bill i { display: none; font-style: normal; color: var(--hot); }
+@media (min-width: 900px) { .bill { font-size: calc((100vw - 2 * var(--gut)) / 24); } .bill p { flex-direction: row; justify-content: space-between; } .bill i { display: block; } }
 .lineup i { font-style: normal; color: var(--hot); }
 .fest { display: block; width: 100%; height: auto; font-family: var(--display); letter-spacing: 1px; }
 
@@ -262,19 +267,20 @@ main { counter-reset: pg; }
     <div class="two">
       <div>
         <p class="d giant">3×</p>
-        <p class="name" style="margin:8px 0 20px; --ob:.031em;">Rock in Rio</p>
-        <div class="years">
-          <div><span class="y">2022</span><span class="sub">Com Teto, no Palco Supernova</span></div>
-          <div><span class="y">2024</span><span class="sub">Com Lukinhas, no Palco Favela</span></div>
-          <div><span class="y">2026</span><span class="sub">Com Lukinhas, no Palco Highway</span></div>
-        </div>
+        <p class="name" style="margin-top:8px; --ob:.031em;">Rock in Rio</p>
       </div>
-      <div>
-        <p class="mono tag">Festivais com o Poesia Acústica</p>
-        <p class="lineup" style="--ob:.031em;">Planeta Brasil <i>·</i> Universo Paralello <i>·</i> Planeta Atlântida <i>·</i> Festival de Inverno Sesc <i>·</i> Encontro das Tribos <i>·</i> Zepelim</p>
-        <p class="sub" style="margin-top:20px;">Entre outros palcos pelo Brasil.</p>
+      <div class="years">
+        <div><span class="y">2022</span><span class="sub">Com Teto, no Palco Supernova</span></div>
+        <div><span class="y">2024</span><span class="sub">Com Lukinhas, no Palco Favela</span></div>
+        <div><span class="y">2026</span><span class="sub">Com Lukinhas, no Palco Highway</span></div>
       </div>
     </div>
+    <p class="mono tag" style="margin-top:40px;">Festivais com o Poesia Acústica</p>
+    <div class="bill">
+      <p><span>Planeta Brasil</span><i>·</i><span>Universo Paralello</span><i>·</i><span>Planeta Atlântida</span></p>
+      <p><span>Festival de Inverno Sesc</span><i>·</i><span>Encontro das Tribos</span><i>·</i><span>Zepelim</span></p>
+    </div>
+    <p class="note">Entre outros palcos pelo Brasil</p>
   </div>
 </section>
 

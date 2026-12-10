@@ -119,11 +119,7 @@ main { counter-reset: pg; }
 /* Palcos */
 .years > div { display: flex; gap: var(--gap); align-items: baseline; border-top: 2px solid var(--line); padding: 12px 0; }
 .years .y { color: var(--hot); font-size: 36px; width: 96px; flex: none; line-height: 1; }
-.lineup { font-size: clamp(36px, 4.6vw, 84px); line-height: 1.06; }
-.billbox { container-type: inline-size; }
-.bill { font-family: var(--display); text-transform: uppercase; line-height: 1.1; font-size: 9.9cqw; display: flex; flex-direction: column; margin-left: -.031em; }
-.bill span { white-space: nowrap; }
-.bill span:nth-child(odd) { color: var(--hot); }
+.lineup { font-size: clamp(36px, 5vw, 92px); line-height: 1.06; }
 .lineup i { font-style: normal; color: var(--hot); }
 .fest { display: block; width: 100%; height: auto; font-family: var(--display); letter-spacing: 1px; }
 
@@ -273,9 +269,9 @@ main { counter-reset: pg; }
           <div><span class="y">2026</span><span class="sub">Com Lukinhas, no Palco Highway</span></div>
         </div>
       </div>
-      <div class="billbox">
+      <div>
         <p class="mono tag">Festivais com o Poesia Acústica</p>
-        <p class="bill"><span>Planeta Brasil</span><span>Universo Paralello</span><span>Planeta Atlântida</span><span>Festival de Inverno Sesc</span><span>Encontro das Tribos</span><span>Zepelim</span></p>
+        <p class="lineup" style="--ob:.031em;">Planeta Brasil <i>·</i> Universo Paralello <i>·</i> Planeta Atlântida <i>·</i> Festival de Inverno Sesc <i>·</i> Encontro das Tribos <i>·</i> Zepelim</p>
         <p class="sub" style="margin-top:20px;">Entre outros palcos pelo Brasil.</p>
       </div>
     </div>

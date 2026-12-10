@@ -142,8 +142,14 @@ a.btn { display: inline-block; text-decoration: none; }
 .city b { font-family: var(--display); font-weight: 400; color: var(--hot); font-size: 30px; }
 
 /* Imprensa */
-#imprensa .d { font-size: clamp(60px, 13.5vw, 230px); color: var(--hot); --ob: .031em; }
-#imprensa .lead { margin: 16px 0 48px; font-size: clamp(18px, 1.9vw, 30px); }
+.bb { background: var(--hot); color: var(--black); padding: clamp(20px, 2.6vw, 44px); }
+.bbi { container-type: inline-size; }
+.bb .d { font-size: calc(100cqw / 3.98); line-height: .9; --ob: .045em; }
+.bb .lead { margin-top: clamp(16px, 2vw, 32px); font-size: clamp(17px, 1.7vw, 28px); font-weight: 600; max-width: 22em; }
+#imprensa .press { align-items: stretch; }
+.outs { display: flex; flex-direction: column; }
+.outs .rule { flex: 1; }
+.outs .rule:last-child { border-bottom: 2px solid currentColor; }
 
 /* Formatos */
 .fhead .d { font-size: clamp(44px, 7.6vw, 132px); line-height: .92; --ob: .031em; }
@@ -184,11 +190,7 @@ a.btn { display: inline-block; text-decoration: none; }
   .tl .y { font-size: 64px; }
   .years .y { font-size: 28px; width: 72px; }
   .years .sub { font-size: 16px; }
-  #imprensa .d { font-size: calc(var(--w) / 4); }
-  #imprensa .lead { margin-bottom: 32px; }
-  #imprensa .lineup { font-size: calc(var(--w) / 8.4); }
-  #imprensa .lineup span { display: block; }
-  #imprensa .lineup i { display: none; }
+  #imprensa .press { row-gap: 28px; }
   .fhead .d { font-size: calc(var(--w) / 6.75); }
   .fgrid { margin-top: 24px; }
   .fc { padding: 12px 0 16px; gap: 4px; border-top-width: 3px; }
@@ -381,9 +383,14 @@ a.btn { display: inline-block; text-decoration: none; }
 <section class="pg" id="imprensa" data-vibe="Manchete" data-scene="1|20000|0.15|1">
   <div class="in rv">
     <p class="mono tag">Na imprensa</p>
-    <p class="d">Billboard Brasil</p>
-    <p class="lead sub">Várias matérias sobre a carreira dele. É a casa onde ele mais aparece.</p>
-    <p class="lineup"><span>Som Brasil na Globo</span> <i>·</i> <span>Sua Música</span> <i>·</i> <span>Flamengo TV</span></p>
+    <div class="two press">
+      <div class="bb"><div class="bbi"><p class="d">Billboard<br>Brasil</p><p class="lead">Várias matérias sobre a carreira dele. É a casa onde ele mais aparece.</p></div></div>
+      <div class="outs">
+        <div class="rule"><p class="name fs-m" style="--ob:.021em;">Som Brasil na Globo</p></div>
+        <div class="rule"><p class="name fs-m" style="--ob:.021em;">Sua Música</p></div>
+        <div class="rule"><p class="name fs-m" style="--ob:.031em;">Flamengo TV</p></div>
+      </div>
+    </div>
     <p class="note">Som Brasil: especial do Poesia Acústica com Pedro Bial, 2024 · Veículos lidos no perfil @salvemalak em 28/11/2026</p>
   </div>
 </section>

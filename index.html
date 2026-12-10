@@ -120,11 +120,10 @@ main { counter-reset: pg; }
 .years > div { display: flex; gap: var(--gap); align-items: baseline; border-top: 2px solid var(--line); padding: 12px 0; }
 .years .y { color: var(--hot); font-size: 36px; width: 96px; flex: none; line-height: 1; }
 .lineup { font-size: clamp(36px, 4.6vw, 84px); line-height: 1.06; }
-.bill { font-family: var(--display); text-transform: uppercase; line-height: 1.08; font-size: calc((100vw - 2 * var(--gut)) / 11.2); }
-.bill p { display: flex; flex-direction: column; }
+.billbox { container-type: inline-size; }
+.bill { font-family: var(--display); text-transform: uppercase; line-height: 1.1; font-size: 9.9cqw; display: flex; flex-direction: column; margin-left: -.031em; }
 .bill span { white-space: nowrap; }
-.bill i { display: none; font-style: normal; color: var(--hot); }
-@media (min-width: 900px) { .bill { font-size: calc((100vw - 2 * var(--gut)) / 24); } .bill p { flex-direction: row; justify-content: space-between; } .bill i { display: block; } }
+.bill span:nth-child(odd) { color: var(--hot); }
 .lineup i { font-style: normal; color: var(--hot); }
 .fest { display: block; width: 100%; height: auto; font-family: var(--display); letter-spacing: 1px; }
 
@@ -267,20 +266,19 @@ main { counter-reset: pg; }
     <div class="two">
       <div>
         <p class="d giant">3×</p>
-        <p class="name" style="margin-top:8px; --ob:.031em;">Rock in Rio</p>
+        <p class="name" style="margin:8px 0 20px; --ob:.031em;">Rock in Rio</p>
+        <div class="years">
+          <div><span class="y">2022</span><span class="sub">Com Teto, no Palco Supernova</span></div>
+          <div><span class="y">2024</span><span class="sub">Com Lukinhas, no Palco Favela</span></div>
+          <div><span class="y">2026</span><span class="sub">Com Lukinhas, no Palco Highway</span></div>
+        </div>
       </div>
-      <div class="years">
-        <div><span class="y">2022</span><span class="sub">Com Teto, no Palco Supernova</span></div>
-        <div><span class="y">2024</span><span class="sub">Com Lukinhas, no Palco Favela</span></div>
-        <div><span class="y">2026</span><span class="sub">Com Lukinhas, no Palco Highway</span></div>
+      <div class="billbox">
+        <p class="mono tag">Festivais com o Poesia Acústica</p>
+        <p class="bill"><span>Planeta Brasil</span><span>Universo Paralello</span><span>Planeta Atlântida</span><span>Festival de Inverno Sesc</span><span>Encontro das Tribos</span><span>Zepelim</span></p>
+        <p class="sub" style="margin-top:20px;">Entre outros palcos pelo Brasil.</p>
       </div>
     </div>
-    <p class="mono tag" style="margin-top:40px;">Festivais com o Poesia Acústica</p>
-    <div class="bill">
-      <p><span>Planeta Brasil</span><i>·</i><span>Universo Paralello</span><i>·</i><span>Planeta Atlântida</span></p>
-      <p><span>Festival de Inverno Sesc</span><i>·</i><span>Encontro das Tribos</span><i>·</i><span>Zepelim</span></p>
-    </div>
-    <p class="note">Entre outros palcos pelo Brasil</p>
   </div>
 </section>
 
@@ -384,7 +382,7 @@ main { counter-reset: pg; }
       <div class="fc"><p class="mono">Palco e sala</p><h3 class="n" style="--ob:.031em;">Palestra</h3><p class="fd">Processo criativo e bastidor de estúdio, como no Spotify Brasil, no Senac e no Crias.Lab.</p></div>
       <div class="fc"><p class="mono">Evento e show</p><h3 class="n" style="--ob:.031em;">Direção musical</h3><p class="fd">Música de campanha, evento ou show de marca, com a assinatura dele.</p></div>
     </div>
-    <p class="note">Valores sob consulta: lucasmalak@yahoo.com.br · Toda publi sinalizada (“parceria paga”, CONAR) · Direito de uso e mídia paga cotados à parte</p>
+    <p class="note">Valores sob consulta: contato@salvemalak.com.br · Toda publi sinalizada (“parceria paga”, CONAR) · Direito de uso e mídia paga cotados à parte</p>
   </div>
 </section>
 
@@ -393,7 +391,7 @@ main { counter-reset: pg; }
     <p class="mono tag">Contato</p>
     <p class="d">Salve.</p>
     <div class="contact end">
-      <div><p class="mono">Contato comercial</p><div class="row"><p class="v" id="mail">lucasmalak@yahoo.com.br</p><button class="btn" id="copy" type="button">Copiar e-mail</button></div></div>
+      <div><p class="mono">Contato comercial</p><div class="row"><p class="v" id="mail">contato@salvemalak.com.br</p><button class="btn" id="copy" type="button">Copiar e-mail</button></div></div>
       <div><p class="mono">No assunto</p><p class="v">Media kit dez 2026</p></div>
     </div>
   </div>
